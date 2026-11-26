@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThermoShift — Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="wrapper">
+    <section class="converter-card">
+      <div class="header">
+        <span class="pill">OIBSIP • Level 1 Task 3</span>
+        <h1>Temperature Converter</h1>
+        <p>Convert accurately between Celsius, Fahrenheit, and Kelvin with absolute zero validation.</p>
+      </div>
+
+      <form id="converter-form" novalidate>
+        <div class="input-row">
+          <div class="field-group">
+            <label for="temp-input">Temperature Value</label>
+            <input
+              type="text"
+              id="temp-input"
+              placeholder="e.g. 37"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="unit-select">Input Unit</label>
+            <select id="unit-select">
+              <option value="C">Celsius (°C)</option>
+              <option value="F">Fahrenheit (°F)</option>
+              <option value="K">Kelvin (K)</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="error-msg" class="error-msg" role="alert"></p>
+
+        <div class="actions">
+          <button type="submit" id="convert-btn" class="btn-primary">Convert Temperature</button>
+          <button type="button" id="reset-btn" class="btn-secondary">Reset</button>
+        </div>
+      </form>
+
+      <div id="results-area" class="results-area hidden">
+        <h2>Converted Results</h2>
+        <div class="results-grid">
+          <div class="result-box">
+            <span class="unit-label">Celsius</span>
+            <strong id="res-c">—</strong>
+          </div>
+          <div class="result-box">
+            <span class="unit-label">Fahrenheit</span>
+            <strong id="res-f">—</strong>
+          </div>
+          <div class="result-box">
+            <span class="unit-label">Kelvin</span>
+            <strong id="res-k">—</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
