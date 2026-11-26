@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daksh Tyagi — Frontend Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Daksh<span>.dev</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-btn">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Profile Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">Open to Frontend & Web Dev Opportunities</span>
+        <h1>Hi, I'm <span>Daksh Tyagi</span></h1>
+        <h2>Frontend Developer</h2>
+        <p>
+          I build responsive, clean, and user-focused web applications with modern frontend technologies
+          and solid backend and database fundamentals.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-circle">DT</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-copy">
+        I am a Frontend Developer and Bachelor of Computer Applications (BCA) student at IGNOU with a strong
+        focus on building fast, accessible, and responsive interfaces using HTML5, CSS3, JavaScript, and React.
+        Alongside frontend engineering, I work with REST APIs, SQL databases, and platforms like Supabase and Netlify
+        to ship complete end-to-end web projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript (ES6+)</span>
+            <span>React.js</span>
+            <span>Responsive Design</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Backend & Databases</h3>
+          <div class="skill-tags">
+            <span>REST APIs</span>
+            <span>SQL / MySQL</span>
+            <span>Supabase</span>
+            <span>Node.js Basics</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Tools & Deployment</h3>
+          <div class="skill-tags">
+            <span>Git & GitHub</span>
+            <span>VS Code</span>
+            <span>Netlify</span>
+            <span>Draw.io</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Web Application</span>
+            <h3>Plan Karo — Event Management System</h3>
+            <p>
+              A structured event booking and vendor management platform designed with multi-level Data Flow Diagrams,
+              user booking workflows, system notifications, and an admin monitoring dashboard.
+            </p>
+          </div>
+          <div class="project-footer">
+            <span class="tech-used">HTML • CSS • JavaScript • SQL</span>
+            <a href="https://github.com/tyagiiDAKSH/PlanKaro-Event-Management-System" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Landing Page</span>
+            <h3>NexaFlow — Cloud Workflow SaaS</h3>
+            <p>
+              A high-contrast, responsive startup landing page featuring sticky navigation, CSS Grid feature layouts,
+              product metrics, and customer testimonials built with semantic HTML5 and CSS3.
+            </p>
+          </div>
+          <div class="project-footer">
+            <span class="tech-used">HTML5 • CSS3 • Flexbox/Grid</span>
+            <a href="https://github.com/tyagiiDAKSH/OIBSIP/tree/main/WebDev-L1-LandingPage" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Utility Tool</span>
+            <h3>Interactive Temperature Converter</h3>
+            <p>
+              A real-time browser utility converting values across Celsius, Fahrenheit, and Kelvin with strict
+              numeric input validation and absolute zero boundary checks.
+            </p>
+          </div>
+          <div class="project-footer">
+            <span class="tech-used">HTML5 • CSS3 • Vanilla JS</span>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container contact-box">
+      <h2>Let's Connect</h2>
+      <p>Have a project idea, internship role, or collaboration in mind? Reach out directly.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <strong>Name:</strong> Daksh Tyagi
+        </div>
+        <div class="contact-item">
+          <strong>Email:</strong> <a href="mailto:work.dakshtyagi@gmail.com">work.dakshtyagi@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>Location:</strong> Ghaziabad, Delhi NCR
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/tyagiiDAKSH" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+        <a href="https://www.linkedin.com/in/daksh-tyagi-b349a527b/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Daksh Tyagi. Built for Oasis Infobyte Web Development Internship.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
